@@ -1,0 +1,15 @@
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 24px;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.hint {
+  margin-top: 8px;
+  font-size: 0.9rem;
+}

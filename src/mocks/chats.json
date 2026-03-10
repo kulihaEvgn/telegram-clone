@@ -1,0 +1,20 @@
+[
+  {
+    "id": "chat-1",
+    "type": "direct",
+    "title": "Алиса",
+    "avatarUrl": null,
+    "lastMessage": "Привет! Как дела?",
+    "unreadCount": 1,
+    "updatedAt": "2025-03-10T12:00:00Z"
+  },
+  {
+    "id": "chat-2",
+    "type": "direct",
+    "title": "Боб",
+    "avatarUrl": null,
+    "lastMessage": "До встречи завтра",
+    "unreadCount": 0,
+    "updatedAt": "2025-03-09T18:30:00Z"
+  }
+]

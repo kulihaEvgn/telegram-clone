@@ -1,0 +1,20 @@
+[
+  {
+    "id": "user-1",
+    "username": "Я",
+    "avatarUrl": null,
+    "status": "online"
+  },
+  {
+    "id": "user-2",
+    "username": "Алиса",
+    "avatarUrl": null,
+    "status": "online"
+  },
+  {
+    "id": "user-3",
+    "username": "Боб",
+    "avatarUrl": null,
+    "status": "offline"
+  }
+]
